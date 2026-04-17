@@ -39,3 +39,4 @@ gd_analysis*.txt
 
 # Claude Code session files
 .claude/
+.streamlit/secrets.toml

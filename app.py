@@ -46,10 +46,13 @@ st.set_page_config(
 with st.sidebar:
     st.title("⚙️ Configuration")
 
+    # Read token from Streamlit secrets (cloud deployment) or env var (local).
+    # On Streamlit Community Cloud, set HF_TOKEN in App Settings → Secrets.
+    _default_token = st.secrets.get("HF_TOKEN", os.environ.get("HF_TOKEN", ""))
     hf_token = st.text_input(
         "HuggingFace Token",
         type="password",
-        value=os.environ.get("HF_TOKEN", ""),
+        value=_default_token,
         help="Required for pyannote diarization. Get one at huggingface.co/settings/tokens"
     )
 

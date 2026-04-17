@@ -1,0 +1,27 @@
+# Core ML / Audio
+faster-whisper          # Replaces openai-whisper — 4x faster, same accuracy, int8 support
+pyannote.audio==3.3.2   # Speaker diarization (3.x works with torch 2.7)
+torch==2.7.0            # Required by pyannote and transformers
+torchaudio==2.7.0       # Audio backend for torch
+torchvision==0.22.0     # Must match torch version exactly
+
+# NLP / Transformers
+transformers            # Hugging Face — text emotion model (DistilRoBERTa)
+sentence-transformers==3.2.1  # 5.x pulls torchcodec (needs FFmpeg); 3.x is stable
+
+# Audio Feature Extraction
+librosa                 # MFCC, spectral, energy, tempo features
+soundfile               # Audio I/O backend for librosa
+pydub                   # Audio format conversion
+
+# UI
+streamlit               # Web UI
+plotly                  # Interactive charts (radar, bar, pie)
+pandas                  # DataFrames for display tables
+
+# v2 Linguistic Analysis
+language-tool-python    # Grammar scoring (LanguageTool, downloads ~200MB Java server on first use)
+wikipedia               # Fact checking against Wikipedia (optional, enabled in sidebar)
+
+# Utilities
+numpy

@@ -1,0 +1,41 @@
+# Virtual environment — never commit this (500MB+)
+venv/
+env/
+.venv/
+
+# Secrets — never commit tokens or API keys
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS
+.DS_Store
+
+# Analysis output files (generated, not source)
+gd_analysis*.txt
+
+# Audio files — usually large, not source code
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+*.webm
+*_converted.wav
+
+# LanguageTool downloads (large Java server)
+~/.cache/language_tool_python/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# Claude Code session files
+.claude/
